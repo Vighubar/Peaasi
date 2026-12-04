@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>peaasi.ee – Võta hetk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <section class="screen" id="start">
+    <div class="start-group">
+      <div><h1 class="hero" data-i18n="startTitle"></h1><p class="body" data-i18n="startText"></p></div>
+      <button class="btn green" data-go="menu" data-i18n="start"></button>
+    </div>
+  </section>
+
+  <section class="screen" id="menu">
+    <h2 class="menu-title" data-i18n="choose"></h2>
+    <button class="card blue" data-go="sorting" style="left:50px;width:342px"><span class="inner"><span class="label" data-i18n="cardSort"></span><img src="assets/menu-mug.svg" class="menu-mug" alt=""></span></button>
+    <button class="card red" data-go="puzzle" style="left:463px;width:347px"><span class="inner"><span class="label" data-i18n="cardPuzzle"></span><img src="assets/menu-puzzle.svg" style="left:17px;top:199px" alt=""></span></button>
+    <button class="card sage" data-go="drawing" style="left:881px;width:348px"><span class="inner"><span class="label" data-i18n="cardDraw"></span><img src="assets/menu-brush.svg" style="left:43px;top:182px" alt=""></span></button>
+  </section>
+
+  <section class="screen game blue" id="sorting">
+    <div class="panel" style="left:24px;width:928px"></div>
+    <div class="panel" style="left:966px;width:290px"></div>
+    <div class="layer"></div>
+  </section>
+
+  <section class="screen game red" id="puzzle">
+    <div class="panel" style="left:24px;width:1232px"></div>
+    <div class="layer"></div>
+  </section>
+
+  <section class="screen game sage" id="drawing">
+    <div class="paper"><canvas width="1232" height="625"></canvas></div>
+    <div class="toolbar">
+      <div class="swatches"></div>
+      <button class="tool" id="clear" style="left:1012px" aria-label="Clear"><img class="d" src="assets/trash.svg" alt=""><img class="p" src="assets/trash-p.svg" alt=""></button>
+      <button class="tool" id="eraser" style="left:1082px" aria-label="Eraser"><img class="d" src="assets/eraser.svg" alt=""><img class="p" src="assets/eraser-p.svg" alt=""></button>
+      <button class="tool" id="done" style="left:1165px" aria-label="Done"><img class="d" src="assets/done-d.svg" alt=""><img class="p" src="assets/done-p.svg" alt=""></button>
+    </div>
+  </section>
+
+  <section class="screen" id="end">
+    <div class="end-group">
+      <div><h2 class="end-title" data-i18n="endTitle"></h2><p class="body end-text" data-i18n="endText"></p></div>
+      <button class="btn green" data-go="start" data-i18n="again"></button>
+    </div>
+  </section>
+
+  <div id="flags">
+    <button data-lang="et" style="left:1114px" aria-label="Eesti"><img src="assets/flag-ee.png" alt=""></button>
+    <button data-lang="en" style="left:1204px" aria-label="English"><img src="assets/flag-en.png" alt=""></button>
+  </div>
+  <img id="logo" src="assets/logo.png" alt="peaasi.ee">
+
+  <button id="back" aria-label="Back"><img class="d" src="assets/back-d.svg" alt=""><img class="p" src="assets/back-p.svg" alt=""></button>
+  <button id="info" class="round" aria-label="Info"><span class="bodies"><img class="d blue" src="assets/body-blue-d.svg" alt=""><img class="p blue" src="assets/body-blue-p.svg" alt=""><img class="d red" src="assets/body-red-d.svg" alt=""><img class="p red" src="assets/body-red-p.svg" alt=""><img class="d green" src="assets/body-green-d.svg" alt=""><img class="p green" src="assets/body-green-p.svg" alt=""></span><span class="glyph info"><img class="d" src="assets/info-d.svg" alt=""><img class="p" src="assets/info-p.svg" alt=""></span></button>
+
+  <div id="overlay" hidden>
+    <div class="dialog confirm" role="dialog" aria-modal="true">
+      <div class="sheet"><p class="question"></p><div class="row"><button class="btn green" id="yes"></button><button class="btn rust" id="no"></button></div></div>
+    </div>
+    <div class="dialog info" role="dialog" aria-modal="true">
+      <div class="sheet">
+        <button class="round" id="close" aria-label="Close"><span class="bodies"><img class="d blue" src="assets/body-blue-d.svg" alt=""><img class="p blue" src="assets/body-blue-p.svg" alt=""><img class="d red" src="assets/body-red-d.svg" alt=""><img class="p red" src="assets/body-red-p.svg" alt=""><img class="d green" src="assets/body-green-d.svg" alt=""><img class="p green" src="assets/body-green-p.svg" alt=""></span><span class="glyph close"><img class="d" src="assets/close-d.svg" alt=""><img class="p" src="assets/close-p.svg" alt=""></span></button>
+        <div class="info-text"><h2></h2><p class="body"></p></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
