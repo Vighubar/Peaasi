@@ -3,23 +3,23 @@ const SOUND = true;   // soft synthesized "tick/click" on pick up, snap and drop
 const I18N = {
   et: {
     startTitle:'Võta hetk enda jaoks', startText:'Lühike paus, et rahuneda ja hinge tõmmata', start:'Alusta',
-    choose:'Vali oma mäng', cardSort:'Sorteeri asjad värvide järgi', cardPuzzle:'Pane pilt tasapisi kokku', cardDraw:'Joonista oma lemmikvärvidega',
-    endTitle:'Tubli! Võtsid hetke enda jaoks.', endText:'Hinga sügavalt sisse ja aeglaselt välja. Võid mängida uuesti või võtta kaasa kleeps, mis viib sind edasi.', again:'Tagasi algusesse',
-    leaveQ:'Kas soovid mängust lahkuda?', stay:'Jätka', leave:'Lahku',
-    finishQ:'Kas sa oled kindel, et soovid lõpetada?', finishYes:'Jah, lõpetan', finishNo:'Ei, jätkan',
-    sorting:['Sorteeri','Astu hubasesse kohvikusse ja aita asjad korda seada. Pane kokku kuuluvad asjad õigesse kohta: tassid tasside juurde, koogid kookide juurde. Siin ei ole kiiret ega valesid vastuseid, tee kõike omas tempos.'],
-    puzzle:['Pusle','Pane pusletükid ükshaaval oma kohale. Keskendu ühele tükile korraga ja lase mõtetel rahuneda.'],
-    drawing:['Joonistamine','Võta värvid ja joonista, mida soovid. Õiget ega valet siin pole. Lase käel liikuda ja mõtetel vaikselt hajuda.']
+    choose:'Vali millega alustad', cardSort:'Sorteeri asjad värvide järgi', cardPuzzle:'Pane pilt tasapisi kokku', cardDraw:'Joonista oma lemmikvärvidega',
+    endTitle:'Hea, et võtsid hetke enda jaoks.', endText:'Hinga sügavalt sisse ja aeglaselt välja. Võid mängida uuesti või kleebise kaasa võtta – selle koodi skaneerides leiad rohkem tuge ja infot.', again:'Tagasi algusesse',
+    leaveQ:'Kas soovid mängu pooleli jätta?', stay:'Jätka', leave:'Lahku',
+    finishQ:'Kas oled kindel, et soovid joonistamise lõpetada?', finishYes:'Jah, lõpetan', finishNo:'Ei, joonistan edasi',
+    sorting:['Sorteeri','Astu hubasesse kohvikusse ja aita asjad korda seada. Pane kruusid, küpsised ja lusikad sama värvi taldrikule. Siin ei ole kiiret ega valesid vastuseid – tee kõike omas tempos.'],
+    puzzle:['Pusle','Pane pusletükid ükshaaval oma kohale ja lase mõtetel rahuneda. Kiiret pole – keskendu korraga vaid ühele tükile.'],
+    drawing:['Joonistamine','Vali värvid ja joonista, mida soovid. Siin pole õiget ega valet – lase käel liikuda ja mõtetel vaikselt hajuda.']
   },
   en: { // not in the Figma file: please have these checked
     startTitle:'Take a moment for yourself', startText:'A short pause to calm down and catch your breath', start:'Start',
-    choose:'Choose your game', cardSort:'Sort things by colour', cardPuzzle:'Put the picture together bit by bit', cardDraw:'Draw with your favourite colours',
-    endTitle:'Well done! You took a moment for yourself.', endText:'Breathe in deeply and slowly out. You can play again, or take a sticker with you that points you onward.', again:'Back to start',
-    leaveQ:'Do you want to leave the game?', stay:'Continue', leave:'Leave',
-    finishQ:'Are you sure you want to finish?', finishYes:'Yes, finish', finishNo:'No, continue',
-    sorting:['Sort','Step into a cosy café and help tidy up. Put the things that belong together in the right place: cups with cups, cakes with cakes. There is no rush and there are no wrong answers, so take your time.'],
-    puzzle:['Puzzle','Place the puzzle pieces one at a time. Focus on one piece and let your thoughts settle.'],
-    drawing:['Drawing','Pick your colours and draw whatever you like. There is no right or wrong here. Let your hand move and your thoughts quietly drift.']
+    choose:'Choose what to start with', cardSort:'Sort things by colour', cardPuzzle:'Put the picture together bit by bit', cardDraw:'Draw with your favourite colours',
+    endTitle:'Good that you took a moment for yourself.', endText:'Breathe in deeply and slowly out. You can play again or take a sticker with you – scan the code to find more support and info.', again:'Back to start',
+    leaveQ:'Do you want to leave the game unfinished?', stay:'Continue', leave:'Leave',
+    finishQ:'Are you sure you want to finish drawing?', finishYes:'Yes, finish', finishNo:'No, keep drawing',
+    sorting:['Sort','Step into a cosy café and help tidy up. Put the mugs, cookies and spoons on the plate of the same colour. There is no rush and there are no wrong answers – take your time.'],
+    puzzle:['Puzzle','Place the puzzle pieces one at a time and let your thoughts settle. There is no rush – focus on just one piece at a time.'],
+    drawing:['Drawing','Pick your colours and draw whatever you like. There is no right or wrong here – let your hand move and your thoughts quietly drift.']
   }
 };
 const $ = (s, r=document) => r.querySelector(s);
