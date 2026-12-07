@@ -30,7 +30,7 @@ h1,h2,.btn,.label,.question{font-family:Fraunces,serif;font-variation-settings:"
 .card.blue{background:var(--blue)}.card.red{background:var(--red)}.card.sage{background:var(--sage)}
 .inner{display:block;position:relative;width:100%;height:100%;background:var(--beige);overflow:hidden}
 .inner img{position:absolute}
-.menu-mug{left:81px;top:244px}
+.menu-mug{left:81px;top:244px;width:131px;height:180px}
 .label{position:absolute;top:22px;left:8px;right:8px;font-size:32px;line-height:1.23;text-align:center}
 .game.blue{background:var(--blue)}.game.red{background:var(--red)}.game.sage{background:var(--sage)}
 .panel{position:absolute;top:24px;height:752px;background:var(--beige);box-shadow:0 4px 4px rgba(0,0,0,.25)}
