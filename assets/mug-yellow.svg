@@ -1,38 +1,38 @@
-<svg width="132" height="180" viewBox="0 0 132 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#filter0_d_90_82)">
-<path d="M119.32 46.09H97.04L94.89 59.33L112.13 61.67L107.82 100.62L89.14 99.06V114.64H113.57C117.64 113.47 119.99 112.93 121.47 106.85L125.79 56.22C125.43 51.35 124.38 48.98 119.32 46.09Z" fill="#D2AB5F" stroke-width="3" stroke="#9F782C"/>
-<path d="M5.78 18.25C15.84 -0.43 87.70 1.12 99.92 18.25" stroke-width="3" stroke="#D2AB5F"/>
-<path d="M5.78 14.94C15.84 -3.75 87.70 -2.19 99.92 14.94" stroke-width="3" stroke="#9F782C"/>
-<path d="M8.66 23.07C24.81 -7.68 106.37 11.22 98.69 23.07C98.69 23.07 43.08 38.07 8.66 23.07Z" fill="#8A7558" stroke-width="3" stroke="#6C4500"/>
-<path d="M44.59 28.18L6.50 15.72L20.87 151.24C37.04 156.95 46.25 158.61 63.27 155.14C92.99 117.75 87.54 85.20 85.55 21.17L44.59 28.18Z" fill="#DBBC7F" stroke="#DBBC7F"/>
-<path d="M20.87 152.02L56.80 157.48L51.05 169.94L15.13 164.49L20.87 152.02Z" fill="#DBBC7F" stroke="#DBBC7F"/>
-<path d="M46.74 171.5C52.18 167.35 63.99 150.47 63.99 150.47H83.39L89.86 163.71L46.74 171.5Z" fill="#D2AB5F" stroke="#D2AB5F"/>
-<path d="M20.16 152.02L14.41 163.71C45.30 172.98 62.22 171.82 92.01 163.71L84.11 150.47C60.19 160.43 46.25 161.28 20.16 152.02Z" stroke-width="3" stroke="#9F782C"/>
-<path d="M99.20 15.72L85.55 21.17C84.26 79.10 81.33 110.32 59.68 156.70L84.11 150.47L99.20 15.72Z" fill="#D2AB5F" stroke="#D2AB5F"/>
-<path d="M5.79 14.94L20.87 150.47C45.85 160.15 59.85 158.74 84.83 150.47L99.92 14.94C63.16 30.73 42.55 32.57 5.79 14.94Z" stroke-width="3" stroke="#9F782C"/>
-<mask id="stroke0_90_82" fill="white">
-<path d="M52.49 54.66L59.11 76.73L80.51 76.73L63.19 90.37L69.81 112.43L52.49 98.79L35.17 112.43L41.79 90.37L24.47 76.73L45.88 76.73L52.49 54.66Z"/>
+<svg width="131" height="180" viewBox="0 0 131 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_102_384)">
+<path d="M118.854 46.0983H96.5784L94.4227 59.3394L111.668 61.6761L107.357 100.621L88.6742 99.063V114.641H113.105C117.175 113.472 119.524 112.939 121.009 106.852L125.321 56.2239C124.97 51.3558 123.914 48.9894 118.854 46.0983Z" fill="#D2AB5F" stroke-width="3" stroke="#9F782C"/>
+<path d="M7.82086 18C17.8807 -0.692621 84.6053 1.86495 96.8209 19" stroke-width="8" stroke="#D2AB5F"/>
+<path d="M5.32086 14.9417C15.3807 -3.75087 87.237 -2.1933 99.4526 14.9417" stroke-width="3" stroke="#9F782C"/>
+<path d="M8.1951 23.0764C24.3422 -7.68595 104.497 10.6528 96.8208 22.5C96.8208 22.5 42.6167 38.073 8.1951 23.0764Z" fill="#8A7558" stroke-width="3" stroke="#6C4500"/>
+<path d="M62.8059 155.143C92.53 117.756 87.0718 85.2008 85.0813 21.1737L65.8209 28.5L44.1233 28.1837L23.3209 24.5L6.03943 15.7214L20.4107 151.249C36.5798 156.958 45.788 158.61 62.8059 155.143Z" fill="#DBBC7F" stroke="#DBBC7F"/>
+<path d="M20.4107 152.028L56.3388 157.48L50.5903 169.942L14.6622 164.49L20.4107 152.028Z" fill="#DBBC7F" stroke="#DBBC7F"/>
+<path d="M46.2789 171.5C51.7153 167.356 63.5244 150.47 63.5244 150.47H82.9256L89.3927 163.711L46.2789 171.5Z" fill="#D2AB5F" stroke="#D2AB5F"/>
+<path d="M19.6921 152.028L13.9436 163.711C44.8328 172.983 61.754 171.828 91.5484 163.711L83.6442 150.47C59.7233 160.435 45.7821 161.28 19.6921 152.028Z" stroke-width="3" stroke="#9F782C"/>
+<path d="M98.734 15.7214L85.0813 21.1737C83.7979 79.1014 80.869 110.326 59.2131 156.701L83.6442 150.47L98.734 15.7214Z" fill="#D2AB5F" stroke="#D2AB5F"/>
+<path d="M5.82095 16.5L20.411 150.47C45.3865 160.157 59.3876 158.74 84.3631 150.47L98.821 16.5C62.0607 32.2945 42.5809 34.1297 5.82095 16.5Z" stroke-width="3" stroke="#9F782C"/>
+<mask id="stroke0_102_384" fill="white">
+<path d="M52.0275 54.6661L58.6419 76.7324L80.0466 76.7324L62.7298 90.3701L69.3442 112.436L52.0275 98.7987L34.7107 112.436L41.3251 90.3701L24.0083 76.7324L45.413 76.7324L52.0275 54.6661Z"/>
 </mask>
-<path d="M52.49 54.66L59.11 76.73L80.51 76.73L63.19 90.37L69.81 112.43L52.49 98.79L35.17 112.43L41.79 90.37L24.47 76.73L45.88 76.73L52.49 54.66Z" stroke-width="6" stroke="#9F782C" mask="url(#stroke0_90_82)"/>
-<g filter="url(#filter1_f_90_82)">
-<path d="M35.25 18.05L52.49 13.38L56.80 18.05" stroke="#EDDDBF"/>
+<path d="M52.0275 54.6661L58.6419 76.7324L80.0466 76.7324L62.7298 90.3701L69.3442 112.436L52.0275 98.7987L34.7107 112.436L41.3251 90.3701L24.0083 76.7324L45.413 76.7324L52.0275 54.6661Z" stroke-width="6" stroke="#9F782C" mask="url(#stroke0_102_384)"/>
+<g filter="url(#filter1_f_102_384)">
+<path d="M34.782 18.0581L52.0275 13.3848L56.3388 18.0581" stroke="#EDDDBF"/>
 </g>
 </g>
 <defs>
-<filter id="filter0_d_90_82" x="0" y="0" width="131.29" height="179.99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_102_384" x="0" y="0" width="130.825" height="179.992" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="4"/>
 <feGaussianBlur stdDeviation="2"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_90_82"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_90_82" result="shape"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_102_384"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_102_384" result="shape"/>
 </filter>
-<filter id="filter1_f_90_82" x="33.12" y="10.82" width="26.05" height="9.71" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter1_f_102_384" x="32.6512" y="10.8229" width="26.0551" height="9.7179" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_90_82"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_102_384"/>
 </filter>
 </defs>
 </svg>
