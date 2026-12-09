@@ -21,10 +21,11 @@ h1,h2,.btn,.label,.question{font-family:Fraunces,serif;font-variation-settings:"
 .start-group{left:290px;top:216px;width:699px}
 .hero{font-size:72px;font-weight:700;color:#47414b;white-space:nowrap;padding:10px;line-height:1.233;display:flex;justify-content:center}
 .start-group .body{padding:10px;white-space:nowrap;display:flex;justify-content:center}
-.end-group{left:230px;top:212px;width:820px;gap:64px}
+.end-group{left:230px;top:212px;width:820px;gap:79px}
 .end-title{font-size:48px;font-weight:700;padding:10px;line-height:1.233}
+.end-btns{display:flex;gap:100px;justify-content:center;width:700px}
 .end-text{width:800px;margin:0 10px;padding:10px 0}
-.menu-title{position:absolute;width:100%;top:80px;text-align:center;font-size:36px;font-weight:600}
+.menu-title{position:absolute;width:100%;top:80px;text-align:center;font-size:40px;font-weight:600}
 .card{position:absolute;top:157px;height:615px;padding:24px;box-shadow:0 4px 4px rgba(0,0,0,.25);transition:transform 90ms}
 .card:active{transform:scale(.98)}
 .card.blue{background:var(--blue)}.card.red{background:var(--red)}.card.sage{background:var(--sage)}
@@ -104,3 +105,5 @@ canvas{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
 .info-text{position:absolute;left:20px;top:154px;height:251px;width:807px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .info-text h2{font-size:48px;font-weight:700;padding:10px;line-height:59px}
 .info-text p{padding:10px;width:807px}
+
+[data-screen=menu] #back{left:20px;top:26px}

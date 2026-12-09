@@ -4,7 +4,7 @@ const I18N = {
   et: {
     startTitle:'Võta hetk enda jaoks', startText:'Lühike paus, et rahuneda ja hinge tõmmata', start:'Alusta',
     choose:'Vali millega alustad', cardSort:'Sorteeri asjad värvide järgi', cardPuzzle:'Pane pilt tasapisi kokku', cardDraw:'Joonista oma lemmikvärvidega',
-    endTitle:'Hea, et võtsid hetke enda jaoks.', endText:'Hinga sügavalt sisse ja aeglaselt välja. Võid mängida uuesti või kleebise kaasa võtta – selle koodi skaneerides leiad rohkem tuge ja infot.', again:'Tagasi algusesse',
+    endTitle:'Hea, et võtsid hetke enda jaoks.', endText:'Hinga sügavalt sisse ja aeglaselt välja. Võid mängida uuesti või kleebise kaasa võtta – selle koodi skaneerides leiad rohkem tuge ja infot.', again:'Tagasi algusesse', games:'Mängud',
     leaveQ:'Kas soovid mängu pooleli jätta?', stay:'Jätka', leave:'Lahku',
     finishQ:'Kas oled kindel, et soovid joonistamise lõpetada?', finishYes:'Jah, lõpetan', finishNo:'Ei, joonistan edasi',
     sorting:['Sorteeri','Astu hubasesse kohvikusse ja aita asjad korda seada. Pane kruusid, küpsised ja lusikad sama värvi taldrikule. Siin ei ole kiiret ega valesid vastuseid – tee kõike omas tempos.'],
@@ -14,7 +14,7 @@ const I18N = {
   en: { // not in the Figma file: please have these checked
     startTitle:'Take a moment for yourself', startText:'A short pause to calm down and catch your breath', start:'Start',
     choose:'Choose what to start with', cardSort:'Sort things by colour', cardPuzzle:'Put the picture together bit by bit', cardDraw:'Draw with your favourite colours',
-    endTitle:'Good that you took a moment for yourself.', endText:'Breathe in deeply and slowly out. You can play again or take a sticker with you – scan the code to find more support and info.', again:'Back to start',
+    endTitle:'Good that you took a moment for yourself.', endText:'Breathe in deeply and slowly out. You can play again or take a sticker with you – scan the code to find more support and info.', again:'Back to start', games:'Games',
     leaveQ:'Do you want to leave the game unfinished?', stay:'Continue', leave:'Leave',
     finishQ:'Are you sure you want to finish drawing?', finishYes:'Yes, finish', finishNo:'No, keep drawing',
     sorting:['Sort','Step into a cosy café and help tidy up. Put the mugs, cookies and spoons on the plate of the same colour. There is no rush and there are no wrong answers – take your time.'],
@@ -41,7 +41,7 @@ function go(name){
   $$('.screen').forEach(s => s.classList.toggle('on', s.id === name));
   $('#flags').hidden = !['start','menu','end'].includes(name);
   $('#logo').hidden = !['start','end'].includes(name);
-  $('#back').hidden = $('#info').hidden = !GAMES.includes(name);
+  $('#back').hidden = !(GAMES.includes(name) || name === 'menu'); $('#info').hidden = !GAMES.includes(name);
   if (name === 'sorting') sorting.reset();
   if (name === 'puzzle') puzzle.reset();
   if (name === 'drawing') drawing.reset();
@@ -74,7 +74,7 @@ function press(el, fn){
 $$('[data-go]').forEach(b => b.onclick = () => press(b, () => go(b.dataset.go)));
 $$('[data-lang]').forEach(b => b.onclick = () => press(b, () => { lang = b.dataset.lang; translate(); }));
 const onPress = (sel, fn) => $(sel).onclick = e => press(e.currentTarget, fn);
-onPress('#back', () => { clearTimeout(finishTimer); openDialog('leave'); });
+onPress('#back', () => { clearTimeout(finishTimer); if (screen === 'menu') go('start'); else openDialog('leave'); });
 onPress('#info', () => { clearTimeout(finishTimer); openDialog('info'); });
 onPress('#close', () => closeDialog());
 // As designed: green (left) / red (right). Leave: Jätka | Lahku. Finish: Jah | Ei.
